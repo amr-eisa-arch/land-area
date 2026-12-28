@@ -1,6 +1,6 @@
 /* عامل الخدمة: يخزّن التطبيق كاملاً فيعمل بلا شبكة.
    كل بناء جديد يرفع رقم النسخة، فيُستبدل الملف ويبقى مخزن المشاريع كما هو. */
-const CACHE = 'land-area-v41';
+const CACHE = 'land-area-v42';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
